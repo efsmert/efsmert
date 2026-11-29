@@ -45,6 +45,4 @@ The official website for **Alpha Kappa Sigma (ΑΚΣ)** fraternity at Northeaste
 
 ---
 
-<div align="center">
-  <i>Building cool things, one commit at a time.</i>
-</div>
+
